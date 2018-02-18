@@ -3,7 +3,24 @@
 RapsberryPi3にUbuntu MATE 16.04をインストールし、ROS Kineticをインストールします。
 以下のリファレンスサイトの情報を参考にしました。
 
-## Referenced URLs:
+## RaspberryPiを入手
+
+どこかで RaspberryPi を入手してください。
+
+[Raspberry Pi 3 コンプリートスターターキット (Standard 32G)](http://amzn.to/2ECQG2n)
+* Raspberry Pi 3 本体（海外製）
+* ケース
+* ヒートシンク
+* ケーブル（HDMI, USB, Ethernet)
+* 電源 (5V3A)
+* microSD 32GB
+
+個別に購入
+* [Raspberry Pi 3 本体(日本製) + ケース](http://amzn.to/2BBWciX)
+* [電源セット(5V 3.0A)－Pi3フル負荷検証済](http://amzn.to/2Hsn45B)
+* [Samsung microSDカード 32GB EVO Plus](http://amzn.to/2EAZi9v)
+
+## ファレンスサイト:
 * https://www.intorobotics.com/how-to-install-ros-kinetic-on-raspberry-pi-3-ubuntu-mate/
 * https://ubuntu-mate.org/raspberry-pi/
 * http://wiki.ros.org/kinetic/Installation/Ubuntu
@@ -53,7 +70,7 @@ $ sudo apt-get install chromium-browser
   upgrade により firefox が起動しなくなってしまったため
 ```
 
-## Install ROS Kinetic (armhf)
+## ROS Kinetic (armhf) のインストール
 
 ```
 $ sudo sh -c 'echo "deb http://packages.ros.org/ros/ubuntu $(lsb_release -sc) main" > /etc/apt/sources.list.d/ros-latest.list'
@@ -70,13 +87,4 @@ $ cd ~/catkin_ws/
 $ catkin_make
 $ echo "source ~/catkin_ws/devel/setup.bash" >> ~/.bashrc
 $ source ~/.bashrc
-$ 
-$ 
-$ 
-$ 
-$ 
-$ 
-$ 
-$ 
-$ 
 ```
