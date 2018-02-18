@@ -28,6 +28,14 @@ $ sudo ddrescue -D --force ubuntu-mate-16.04.2-desktop-armhf-raspberry-pi.img /d
 $ sudo apt update
 $ sudo apt upgrade
 $ dpkg-reconfigure keyboard-configuration
+  "Sun Type 7 USB (日本語レイアウト) / 日本語 106 キー"
+  日本語
+  日本語 - 日本語（かな 86）
+  切り替えなし
+  一時切り替えなし
+  キーボード配置のデフォルト
+  コンポーズキーなし
+  No
 $ sudo apt-get install ibus-mozc
 ```
 
