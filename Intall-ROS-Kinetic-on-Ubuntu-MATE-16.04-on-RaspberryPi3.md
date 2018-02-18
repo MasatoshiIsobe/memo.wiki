@@ -20,7 +20,7 @@ RapsberryPi3にUbuntu MATE 16.04をインストールし、ROS Kineticをイン�
 * [電源セット(5V 3.0A)－Pi3フル負荷検証済](http://amzn.to/2Hsn45B)
 * [Samsung microSDカード 32GB EVO Plus](http://amzn.to/2EAZi9v)
 
-## ファレンスサイト:
+## リファレンスサイト:
 * https://www.intorobotics.com/how-to-install-ros-kinetic-on-raspberry-pi-3-ubuntu-mate/
 * https://ubuntu-mate.org/raspberry-pi/
 * http://wiki.ros.org/kinetic/Installation/Ubuntu
