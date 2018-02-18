@@ -10,7 +10,11 @@ Referenced URLs:
 
 2. Install tools
 
-* ssudo apt-get install gnome-disk-utility
+* sudo apt-get install gnome-disk-utility
+
+* sudo apt-get install gddrescue xz-utils
+* unxz ubuntu-mate-16.04.2-desktop-armhf-raspberry-pi.img.xz
+* sudo ddrescue -D --force ubuntu-mate-16.04.2-desktop-armhf-raspberry-pi.img /dev/sdx
 
 3. Extract and write image into a microSD by gnome-disk-utility
 
