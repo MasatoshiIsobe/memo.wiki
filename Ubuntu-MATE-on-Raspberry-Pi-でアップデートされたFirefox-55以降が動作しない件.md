@@ -17,7 +17,7 @@ $ sudo apt-get purge firefox
 何かしらの方法（FileZilla, Chromium, ftpコマンドなど）で、次のFTPサイトに接続します。  
 ftp://ports.ubuntu.com/
 
-3. 次のフォルダまでフォルダをたどります。 
+3. 次のフォルダまでフォルダをたどります。  
 ftp://ports.ubuntu.com/ubuntu-ports/pool/main/f/firefox/
 
 4. 次のファイルをダウンロードします  
