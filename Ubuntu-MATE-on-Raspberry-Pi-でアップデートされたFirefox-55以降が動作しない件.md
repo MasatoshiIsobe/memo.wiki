@@ -30,4 +30,14 @@ $ sudo dpkg -i firefox_52.0.2+build1-0ubuntu0.12.04.1_armhf.deb
 $ sudo dpkg -i firefox-locale-ja_52.0.2+build1-0ubuntu0.12.04.1_armhf.deb
 ```
 
-これで以前と同じ旧バージョンのFirefoxが起動するはずです。
+6. 次のコマンドでFirefoxの更新をブロックします。
+```
+$ sudo apt-mark hold firefox
+```
+
+正常に起動できるFirefoxが利用できるようになった場合は、次のように更新のブロックを解除できます。
+```
+$ sudo apt-mark unhold firefox
+```
+
+これで以前と同じ旧バージョンのFirefox(日本語版)が起動するはずです。
